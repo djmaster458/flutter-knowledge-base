@@ -9,8 +9,15 @@ dependencies:
   flutter:
     sdk: flutter
   cupertino_icons: ^1.0.2
-  provider: ^6.0.0
-  get_it: ^7.5.0
+  
+  # Routing
+  go_router: ^14.0.0
+  
+  # State Management
+  flutter_riverpod: ^2.4.0
+  
+  # HTTP client (for MVVM examples)
+  http: ^1.1.0
 
 dev_dependencies:
   flutter_test:
